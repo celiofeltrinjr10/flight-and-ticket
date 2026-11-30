@@ -1,0 +1,25 @@
+run_id,quando,etapa,fonte,direcao,data,tentativa,erro
+2026-11-30_1929,2026-11-30T18:30:02+00:00,A,google_ff,ida,2026-12-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-11-30_1929,2026-11-30T18:30:33+00:00,A,google_ff,ida,2026-12-04,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-11-30_1929,2026-11-30T18:30:58+00:00,A,google_ff,ida,2026-12-04,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-11-30_1929,2026-11-30T18:32:50+00:00,A,google_ff,ida,2026-12-20,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-11-30_1929,2026-11-30T18:37:18+00:00,A,google_ff,volta,2027-02-06,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-11-30_1929,2026-11-30T18:42:29+00:00,B,google_browser,idavolta,2026-12-01,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:42:49+00:00,B,google_browser,idavolta,2026-12-12,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:43:55+00:00,B,google_browser,idavolta,2026-12-05,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:44:43+00:00,B,google_browser,idavolta,2026-12-13,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:44:53+00:00,B,google_browser,idavolta,2026-12-20,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:45:00+00:00,B,google_browser,idavolta,2026-12-13,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:45:22+00:00,B,google_browser,idavolta,2026-12-13,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:46:09+00:00,B,google_browser,idavolta,2026-12-08,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:46:18+00:00,B,google_browser,idavolta,2026-12-08,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:46:44+00:00,B,google_browser,idavolta,2026-12-18,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:46:50+00:00,B,google_browser,idavolta,2026-12-18,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:47:11+00:00,B,google_browser,idavolta,2026-12-08,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:47:46+00:00,B,google_browser,idavolta,2026-12-17,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:48:45+00:00,B,google_browser,idavolta,2026-12-23,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:49:12+00:00,B,google_browser,idavolta,2026-12-19,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:49:30+00:00,B,google_browser,idavolta,2026-12-17,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:49:40+00:00,B,google_browser,idavolta,2026-12-19,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:49:48+00:00,B,google_browser,idavolta,2026-12-23,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-11-30_1929,2026-11-30T18:50:13+00:00,B,google_browser,idavolta,2026-12-17,1,NoResults: o Google não mostrou ida e volta para esta combinação
