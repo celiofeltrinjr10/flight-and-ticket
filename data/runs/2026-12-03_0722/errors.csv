@@ -1,0 +1,169 @@
+run_id,quando,etapa,fonte,direcao,data,tentativa,erro
+2026-12-03_0722,2026-12-03T06:22:16+00:00,A,google_ff,ida,2026-12-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:22:46+00:00,A,google_ff,ida,2026-12-04,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:23:08+00:00,A,google_ff,ida,2026-12-04,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:23:16+00:00,A,google_browser,ida,2026-12-04,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:23:40+00:00,A,google_browser,ida,2026-12-04,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:23:55+00:00,A,google_ff,ida,2026-12-06,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:24:17+00:00,A,google_ff,ida,2026-12-06,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:24:24+00:00,A,google_browser,ida,2026-12-06,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:24:48+00:00,A,google_browser,ida,2026-12-06,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:24:54+00:00,A,google_ff,ida,2026-12-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:25:17+00:00,A,google_ff,ida,2026-12-07,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:25:23+00:00,A,google_browser,ida,2026-12-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:25:44+00:00,A,google_browser,ida,2026-12-07,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:25:51+00:00,A,google_ff,ida,2026-12-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:26:14+00:00,A,google_ff,ida,2026-12-08,2,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-03_0722,2026-12-03T06:27:06+00:00,A,google_ff,ida,2026-12-08,3,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:27:11+00:00,A,google_browser,ida,2026-12-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:27:37+00:00,A,google_browser,ida,2026-12-08,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:27:44+00:00,A,google_ff,ida,2026-12-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:28:04+00:00,A,google_ff,ida,2026-12-09,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:28:12+00:00,A,google_browser,ida,2026-12-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:28:38+00:00,A,google_ff,ida,2026-12-10,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:28:58+00:00,A,google_ff,ida,2026-12-10,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:29:06+00:00,A,google_browser,ida,2026-12-10,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:29:29+00:00,A,google_browser,ida,2026-12-10,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:29:37+00:00,A,google_ff,ida,2026-12-11,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:29:58+00:00,A,google_ff,ida,2026-12-11,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:30:03+00:00,A,google_browser,ida,2026-12-11,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:30:29+00:00,A,google_browser,ida,2026-12-11,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:30:36+00:00,A,google_ff,ida,2026-12-12,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:30:57+00:00,A,google_ff,ida,2026-12-12,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:31:09+00:00,A,google_ff,ida,2026-12-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:31:30+00:00,A,google_ff,ida,2026-12-13,2,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-03_0722,2026-12-03T06:32:24+00:00,A,google_ff,ida,2026-12-13,3,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:32:36+00:00,A,google_ff,ida,2026-12-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:32:59+00:00,A,google_ff,ida,2026-12-14,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:33:07+00:00,A,google_browser,ida,2026-12-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:34:07+00:00,A,google_ff,ida,2026-12-20,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:34:43+00:00,A,google_ff,ida,2026-12-22,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:35:13+00:00,A,google_ff,ida,2026-12-23,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:35:35+00:00,A,google_ff,ida,2026-12-23,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:35:59+00:00,A,google_ff,volta,2027-01-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:36:21+00:00,A,google_ff,volta,2027-01-03,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:36:37+00:00,A,google_ff,volta,2027-01-05,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:37:15+00:00,A,google_ff,volta,2027-01-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:37:45+00:00,A,google_ff,volta,2027-01-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:38:08+00:00,A,google_ff,volta,2027-01-08,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:38:20+00:00,A,google_ff,volta,2027-01-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:38:44+00:00,A,google_ff,volta,2027-01-09,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:39:01+00:00,A,google_ff,volta,2027-01-11,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:39:32+00:00,A,google_ff,volta,2027-01-12,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:39:56+00:00,A,google_ff,volta,2027-01-12,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:40:04+00:00,A,google_browser,volta,2027-01-12,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:40:30+00:00,A,google_ff,volta,2027-01-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:40:54+00:00,A,google_ff,volta,2027-01-13,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:41:02+00:00,A,google_browser,volta,2027-01-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:41:27+00:00,A,google_browser,volta,2027-01-13,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:41:35+00:00,A,google_ff,volta,2027-01-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:42:09+00:00,A,google_ff,volta,2027-01-16,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:42:38+00:00,A,google_ff,volta,2027-01-17,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:43:00+00:00,A,google_ff,volta,2027-01-17,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:43:14+00:00,A,google_ff,volta,2027-01-18,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:43:34+00:00,A,google_ff,volta,2027-01-18,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:43:43+00:00,A,google_browser,volta,2027-01-18,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:44:07+00:00,A,google_browser,volta,2027-01-18,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:44:13+00:00,A,google_ff,volta,2027-01-19,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:44:34+00:00,A,google_ff,volta,2027-01-19,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:44:41+00:00,A,google_browser,volta,2027-01-19,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:45:05+00:00,A,google_browser,volta,2027-01-19,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:45:15+00:00,A,google_ff,volta,2027-01-21,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:45:41+00:00,A,google_ff,volta,2027-01-21,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:45:47+00:00,A,google_browser,volta,2027-01-21,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:46:09+00:00,A,google_browser,volta,2027-01-21,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:46:16+00:00,A,google_ff,volta,2027-01-22,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:46:47+00:00,A,google_ff,volta,2027-01-23,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:47:17+00:00,A,google_ff,volta,2027-01-24,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:47:39+00:00,A,google_ff,volta,2027-01-24,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:47:45+00:00,A,google_browser,volta,2027-01-24,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:48:11+00:00,A,google_browser,volta,2027-01-24,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:48:18+00:00,A,google_ff,volta,2027-01-25,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:48:41+00:00,A,google_ff,volta,2027-01-25,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:48:49+00:00,A,google_browser,volta,2027-01-25,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:49:14+00:00,A,google_browser,volta,2027-01-25,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:49:20+00:00,A,google_ff,volta,2027-01-26,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:49:41+00:00,A,google_ff,volta,2027-01-26,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:49:49+00:00,A,google_browser,volta,2027-01-26,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:50:14+00:00,A,google_browser,volta,2027-01-26,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:50:20+00:00,A,google_ff,volta,2027-01-27,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:50:42+00:00,A,google_ff,volta,2027-01-27,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:51:10+00:00,A,google_ff,volta,2027-01-30,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:51:34+00:00,A,google_ff,volta,2027-01-30,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:51:42+00:00,A,google_browser,volta,2027-01-30,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:52:08+00:00,A,google_browser,volta,2027-01-30,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:52:13+00:00,A,google_ff,volta,2027-01-31,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:52:36+00:00,A,google_ff,volta,2027-01-31,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:52:45+00:00,A,google_browser,volta,2027-01-31,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:53:10+00:00,A,google_browser,volta,2027-01-31,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:53:16+00:00,A,google_ff,volta,2027-02-01,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:53:39+00:00,A,google_ff,volta,2027-02-01,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:53:44+00:00,A,google_browser,volta,2027-02-01,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:54:10+00:00,A,google_browser,volta,2027-02-01,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:54:14+00:00,A,google_ff,volta,2027-02-02,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-03_0722,2026-12-03T06:54:38+00:00,A,google_ff,volta,2027-02-02,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:54:50+00:00,A,google_ff,volta,2027-02-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:55:11+00:00,A,google_ff,volta,2027-02-03,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:55:19+00:00,A,google_browser,volta,2027-02-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:55:55+00:00,A,google_ff,volta,2027-02-05,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:56:18+00:00,A,google_ff,volta,2027-02-05,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:56:23+00:00,A,google_browser,volta,2027-02-05,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:56:48+00:00,A,google_browser,volta,2027-02-05,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:56:58+00:00,A,google_ff,volta,2027-02-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:57:23+00:00,A,google_ff,volta,2027-02-07,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:57:29+00:00,A,google_browser,volta,2027-02-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:57:54+00:00,A,google_browser,volta,2027-02-07,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:58:00+00:00,A,google_ff,volta,2027-02-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:58:31+00:00,A,google_ff,volta,2027-02-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:58:56+00:00,A,google_ff,volta,2027-02-09,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:59:03+00:00,A,google_browser,volta,2027-02-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:59:32+00:00,A,google_ff,volta,2027-02-10,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T06:59:55+00:00,A,google_ff,volta,2027-02-10,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:00:01+00:00,A,google_browser,volta,2027-02-10,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:00:27+00:00,A,google_browser,volta,2027-02-10,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:00:33+00:00,A,google_ff,volta,2027-02-11,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:00:55+00:00,A,google_ff,volta,2027-02-11,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:01:02+00:00,A,google_browser,volta,2027-02-11,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:01:24+00:00,A,google_browser,volta,2027-02-11,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:01:32+00:00,A,google_ff,volta,2027-02-12,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:01:57+00:00,A,google_ff,volta,2027-02-12,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:02:03+00:00,A,google_browser,volta,2027-02-12,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:02:26+00:00,A,google_browser,volta,2027-02-12,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:02:32+00:00,A,google_ff,volta,2027-02-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:02:54+00:00,A,google_ff,volta,2027-02-13,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:03:00+00:00,A,google_browser,volta,2027-02-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:03:24+00:00,A,google_browser,volta,2027-02-13,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:03:31+00:00,A,google_ff,volta,2027-02-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:03:55+00:00,A,google_ff,volta,2027-02-14,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:04:04+00:00,A,google_browser,volta,2027-02-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:04:27+00:00,A,google_browser,volta,2027-02-14,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:04:32+00:00,A,google_ff,volta,2027-02-15,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:04:54+00:00,A,google_ff,volta,2027-02-15,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:05:03+00:00,A,google_browser,volta,2027-02-15,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:05:26+00:00,A,google_browser,volta,2027-02-15,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-03_0722,2026-12-03T07:05:33+00:00,B,google_browser,idavolta,2026-12-03,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:05:43+00:00,B,google_browser,idavolta,2026-12-12,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:05:53+00:00,B,google_browser,idavolta,2026-12-03,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:07:01+00:00,B,google_browser,idavolta,2026-12-20,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:07:08+00:00,B,google_browser,idavolta,2026-12-20,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:07:15+00:00,B,google_browser,idavolta,2026-12-13,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:07:46+00:00,B,google_browser,idavolta,2026-12-20,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:07:52+00:00,B,google_browser,idavolta,2026-12-13,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:08:00+00:00,B,google_browser,idavolta,2026-12-12,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:09:13+00:00,B,google_browser,idavolta,2026-12-14,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:09:35+00:00,B,google_browser,idavolta,2026-12-15,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:09:44+00:00,B,google_browser,idavolta,2026-12-15,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:09:52+00:00,B,google_browser,idavolta,2026-12-16,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:09:59+00:00,B,google_browser,idavolta,2026-12-14,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:10:06+00:00,B,google_browser,idavolta,2026-12-15,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:10:15+00:00,B,google_browser,idavolta,2026-12-16,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:10:35+00:00,B,google_browser,idavolta,2026-12-17,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:11:10+00:00,B,google_browser,idavolta,2026-12-21,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:11:19+00:00,B,google_browser,idavolta,2026-12-17,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:11:39+00:00,B,google_browser,idavolta,2026-12-21,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:12:02+00:00,B,google_browser,idavolta,2026-12-23,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:12:24+00:00,B,google_browser,idavolta,2026-12-19,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:13:21+00:00,B,google_browser,idavolta,2026-12-22,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:13:42+00:00,B,google_browser,idavolta,2026-12-19,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:14:05+00:00,B,google_browser,idavolta,2026-12-18,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-03_0722,2026-12-03T07:14:38+00:00,B,google_browser,idavolta,2026-12-22,1,NoResults: o Google não mostrou ida e volta para esta combinação
