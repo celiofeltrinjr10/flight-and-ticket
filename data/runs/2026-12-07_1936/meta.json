@@ -1,0 +1,19 @@
+{
+  "run_id": "2026-12-07_1936",
+  "inicio": "2026-12-07T18:36:19+00:00",
+  "fim": "2026-12-07T19:09:49+00:00",
+  "poc": false,
+  "etapas": "AB",
+  "fontes": {
+    "etapa_a": "google_ff",
+    "etapa_a_reserva": "google_browser",
+    "etapa_b": "google_browser"
+  },
+  "buscas": 126,
+  "falhas": 4,
+  "tentativas_com_erro": 57,
+  "itinerarios": 613,
+  "itinerarios_validos": 613,
+  "combinacoes_ida_volta": 48,
+  "erro_fatal": ""
+}

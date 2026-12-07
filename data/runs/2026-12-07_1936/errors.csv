@@ -1,0 +1,58 @@
+run_id,quando,etapa,fonte,direcao,data,tentativa,erro
+2026-12-07_1936,2026-12-07T18:36:19+00:00,A,google_ff,ida,2026-12-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:36:40+00:00,A,google_ff,ida,2026-12-07,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:36:47+00:00,A,google_browser,ida,2026-12-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:37:09+00:00,A,google_browser,ida,2026-12-07,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:37:17+00:00,A,google_ff,ida,2026-12-08,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-07_1936,2026-12-07T18:37:47+00:00,A,google_ff,ida,2026-12-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:38:09+00:00,A,google_ff,ida,2026-12-09,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:38:25+00:00,A,google_ff,ida,2026-12-10,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:39:08+00:00,A,google_ff,ida,2026-12-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:39:31+00:00,A,google_ff,ida,2026-12-13,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:39:47+00:00,A,google_ff,ida,2026-12-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:40:10+00:00,A,google_ff,ida,2026-12-14,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:40:16+00:00,A,google_browser,ida,2026-12-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:40:47+00:00,A,google_ff,ida,2026-12-15,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:41:17+00:00,A,google_ff,ida,2026-12-16,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-07_1936,2026-12-07T18:41:41+00:00,A,google_ff,ida,2026-12-16,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:41:54+00:00,A,google_ff,ida,2026-12-17,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:42:19+00:00,A,google_ff,ida,2026-12-17,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:42:27+00:00,A,google_browser,ida,2026-12-17,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:42:57+00:00,A,google_ff,ida,2026-12-18,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:44:00+00:00,A,google_ff,volta,2027-01-01,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:44:25+00:00,A,google_ff,volta,2027-01-01,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:44:39+00:00,A,google_ff,volta,2027-01-02,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:45:04+00:00,A,google_ff,volta,2027-01-02,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:45:16+00:00,A,google_ff,volta,2027-01-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:45:45+00:00,A,google_ff,volta,2027-01-04,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:46:27+00:00,A,google_ff,volta,2027-01-07,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-07_1936,2026-12-07T18:46:53+00:00,A,google_ff,volta,2027-01-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:47:22+00:00,A,google_ff,volta,2027-01-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:47:47+00:00,A,google_ff,volta,2027-01-09,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:47:54+00:00,A,google_browser,volta,2027-01-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:48:32+00:00,A,google_ff,volta,2027-01-11,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-07_1936,2026-12-07T18:48:54+00:00,A,google_ff,volta,2027-01-11,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:49:10+00:00,A,google_ff,volta,2027-01-12,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:49:32+00:00,A,google_ff,volta,2027-01-12,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:49:45+00:00,A,google_ff,volta,2027-01-13,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:50:24+00:00,A,google_ff,volta,2027-01-15,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:51:05+00:00,A,google_ff,volta,2027-01-18,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:51:28+00:00,A,google_ff,volta,2027-01-18,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:51:43+00:00,A,google_ff,volta,2027-01-19,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-07_1936,2026-12-07T18:52:05+00:00,A,google_ff,volta,2027-01-19,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:52:14+00:00,A,google_browser,volta,2027-01-19,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:53:31+00:00,A,google_ff,volta,2027-01-27,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:54:03+00:00,A,google_ff,volta,2027-01-28,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:55:02+00:00,A,google_ff,volta,2027-02-03,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:55:28+00:00,A,google_ff,volta,2027-02-04,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-07_1936,2026-12-07T18:56:00+00:00,A,google_ff,volta,2027-02-06,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:56:25+00:00,A,google_ff,volta,2027-02-06,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:56:35+00:00,A,google_ff,volta,2027-02-07,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:57:03+00:00,A,google_ff,volta,2027-02-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:57:34+00:00,A,google_ff,volta,2027-02-09,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:58:02+00:00,A,google_ff,volta,2027-02-10,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:58:49+00:00,A,google_ff,volta,2027-02-14,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:59:16+00:00,A,google_ff,volta,2027-02-15,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:59:38+00:00,A,google_ff,volta,2027-02-15,2,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-07_1936,2026-12-07T18:59:52+00:00,B,google_browser,idavolta,2026-12-08,1,NoResults: o Google não mostrou ida e volta para esta combinação
+2026-12-07_1936,2026-12-07T19:02:12+00:00,B,google_browser,idavolta,2026-12-23,1,NoResults: o Google não mostrou ida e volta para esta combinação
