@@ -1,0 +1,4 @@
+run_id,quando,etapa,fonte,direcao,data,tentativa,erro
+2026-12-08_1844,2026-12-08T17:44:41+00:00,A,google_ff,ida,2026-12-08,1,EmptyResult: o Google respondeu sem nenhum voo para esta data
+2026-12-08_1844,2026-12-08T17:49:25+00:00,A,google_ff,volta,2027-01-25,1,PageError: página sem o bloco de resultados (título: 'Verifying...')
+2026-12-08_1844,2026-12-08T17:54:21+00:00,B,google_browser,idavolta,2026-12-23,1,NoResults: o Google não mostrou ida e volta para esta combinação
